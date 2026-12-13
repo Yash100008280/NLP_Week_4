@@ -1,0 +1,25 @@
+experiment,query,answer,retrieved_sources,retrieval_hit,answer_quality,context_tokens,input_tokens
+A,What does BERT stand for?,Bidirectional,"bert, bert, bert",1,0.25,296,314
+A,What does FAISS stand for?,FAISS,"rag, rag, bert",0,0.25,298,316
+A,Explain the architecture of a Transformer.,"X = LayerNorm(x_l + Sublayer(x_l)), X = LayerNorm(x_l + Sublayer(x_l))","transformers, transformers, transformers",1,0.0,299,318
+A,Explain the complete RAG pipeline.,a retrieval-augmented generation,"rag, rag, rag",1,0.5,301,319
+B,What does BERT stand for?,Transformers,"bert, bert, bert",1,0.25,301,319
+B,What does FAISS stand for?,WORLD,"rag, transformers, vector_search",1,0.0,299,317
+B,Explain the architecture of a Transformer.,a decoder-only Transformer architecture trained via autoregressive causal language modeling,"transformers, transformers, gpt",1,0.25,298,317
+B,Explain the complete RAG pipeline.,RAG,"rag, rag, rag",1,0.0,301,319
+C,What does BERT stand for?,"Bidirectional Self-Attention, WordPiece, Pretraining Objectives, and Fine-Tuning","bert, bert, bert",1,0.25,732,512
+C,What does FAISS stand for?,Retrieval-Augmented Generation,"rag, bert, rag",0,0.0,591,512
+C,Explain the architecture of a Transformer.,"Transformer architectures: self-attention Mechanics, positional encoding, and scaling TOPIC: Transformers (Scaled Dot-Product Attention, Multi-Head Attention, RoPE, KV Cache, and MoE) 1. SCALED DOT-PRODUCT AND MULTI-HEAD SELF-ATTENTION Introduced by Vaswani et al. (2017), the Transformer disp","transformers, transformers, gpt",1,0.25,731,512
+C,Explain the complete RAG pipeline.,Precision measures whether ground-truth relevant chunks are ranked at the top of the retrieved list rather than buried beneath distracting noise.,"rag, rag, rag",1,0.0,749,512
+D,What does BERT stand for?,"Bidirectional Self-Attention, WordPiece, Pretraining Objectives, and Fine-Tuning","bert, bert, bert",1,0.25,1452,512
+D,What does FAISS stand for?,Retrieval-Augmented Generation,"rag, bert, rag",0,0.0,841,512
+D,Explain the architecture of a Transformer.,"Transformers (Scaled Dot-Product Attention, Multi-Head Attention, RoPE, KV Cache, and MoE)","transformers, transformers, gpt",1,0.25,1481,512
+D,Explain the complete RAG pipeline.,"Fixed-size token chunking splits text every C tokens with an overlap window of O tokens (commonly 10 to 20 percent of C). Small chunks (100–250 tokens) concentrate semantic density around specific facts, boosting retrieval precision for narrow factoid queries, but frequently sever multi-sentence arguments or separate a numerical table from its explanatory caption.","rag, rag, transformers",1,0.25,1272,512
+E,What does BERT stand for?,Bidirectional,"bert, bert, rag",1,0.25,2532,512
+E,What does FAISS stand for?,Retrieval-Augmented Generation,"rag, bert, transformers",0,0.0,2237,512
+E,Explain the architecture of a Transformer.,"Transformers (Scaled Dot-Product Attention, Multi-Head Attention, RoPE, KV Cache, and MoE)","transformers, gpt, bert",1,0.25,2946,512
+E,Explain the complete RAG pipeline.,"Fixed-size token chunking splits text every C tokens with an overlap window of O tokens (commonly 10 to 20 percent of C). Small chunks (100–250 tokens) concentrate semantic density around specific facts, boosting retrieval precision for narrow factoid queries, but frequently sever multi-sentence arguments or separate a numerical table from its explanatory caption.","rag, rag, transformers",1,0.25,2549,512
+F,What does BERT stand for?,Bidirectional,"bert, bert, bert",1,0.25,1380,512
+F,What does FAISS stand for?,Retrieval-Augmented Generation,"rag, bert, rag",0,0.0,1201,512
+F,Explain the architecture of a Transformer.,"Transformers (Scaled Dot-Product Attention, Multi-Head Attention, RoPE, KV Cache, and MoE)","transformers, gpt, transformers",1,0.25,2342,512
+F,Explain the complete RAG pipeline.,"Fixed-size token chunking splits text every C tokens with an overlap window of O tokens (commonly 10 to 20 percent of C). Small chunks (100–250 tokens) concentrate semantic density around specific facts, boosting retrieval precision for narrow factoid queries, but frequently sever multi-sentence arguments or separate a numerical table from its explanatory caption.","rag, rag, rag",1,0.25,1364,512
